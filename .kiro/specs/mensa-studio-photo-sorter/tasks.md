@@ -154,7 +154,7 @@ Commands (non-watch):
   - [x] 8.1 Implement `SessionRecord`, `SessionRecordSet` and `SessionFilePrinter`
     - Header line, `#current=` line (omitted when `CurrentFileName` is null), one `name TAB folder TAB rating` line per entry, CR LF on every line, `PrintBytes` as UTF-8 without BOM
     - _Requirements: 10.1, 10.2, 10.3_
-  - [ ] 8.2 Implement `SkipReason`, `SkippedLine`, `SessionParseResult` and `SessionFileParser`
+  - [x] 8.2 Implement `SkipReason`, `SkippedLine`, `SessionParseResult` and `SessionFileParser`
     - Byte overload with strict UTF-8 and optional BOM (`SessionFileReadException` on invalid UTF-8); LF or CR LF; rules evaluated in the design's table order with the TAB test first; first TAB-free `#current=` line wins; skipped lines reported with one-based line numbers and reasons
     - _Requirements: 10.4, 10.5, 10.6, 10.8, 11.11_
   - [ ]* 8.3 Write property test for session file round trip
