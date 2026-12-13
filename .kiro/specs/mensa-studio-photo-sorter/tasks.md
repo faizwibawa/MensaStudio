@@ -58,7 +58,7 @@ Commands (non-watch):
   - [ ]* 3.4 Write property test for sidecar matching
     - **Property 4: Sidecar matching agrees with a reference model and ignores enumeration order**
     - **Validates: Requirements 3.1, 3.2, 3.3, 3.4, 3.5, 3.7**
-  - [ ] 3.5 Implement `FolderScanner` and `UnsureFolderResolver`
+  - [x] 3.5 Implement `FolderScanner` and `UnsureFolderResolver`
     - Scan: `EnumerateFileNames` only (subfolders excluded by construction), drop app files, split photos/RAWs, `SidecarMatcher.Match`, set `HasSessionFile`; wrap enumeration failures in `FolderReadException`
     - Resolver: direct subfolder named `Unsure` compared OrdinalIgnoreCase, or null
     - _Requirements: 1.3, 1.4, 1.7, 2.1, 2.2, 2.3, 3.1, 16.7_
