@@ -174,7 +174,7 @@ Commands (non-watch):
   - Run `dotnet test tests/MensaStudio.Core.Tests -c Release`. Ensure all tests pass, ask the user if questions arise.
 
 - [ ] 10. Implement session merging
-  - [ ] 10.1 Implement `MergeResult` and `SessionMerger.Merge`
+  - [x] 10.1 Implement `MergeResult` and `SessionMerger.Merge`
     - First matching record per name (OrdinalIgnoreCase), verbatim Folder/Rating for matches, prefix-seeded Rating for new photos, `parse == null` seeds every photo, `DroppedCount` = unmatched + duplicate-skipped, current from `#current=` or 0, `Changed` flag
     - _Requirements: 9.7, 9.9, 9.10, 11.7, 11.8, 11.9, 11.11, 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7, 12.8, 16.4, 16.5_
   - [ ]* 10.2 Write property test for merge contents
