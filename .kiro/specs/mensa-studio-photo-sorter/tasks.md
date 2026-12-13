@@ -188,7 +188,7 @@ Commands (non-watch):
     - **Validates: Requirements 12.3, 12.8**
 
 - [ ] 11. Implement continuous session saving
-  - [ ] 11.1 Implement `SessionStore`, `SaveOutcome` and `SaveStatus`
+  - [x] 11.1 Implement `SessionStore`, `SaveOutcome` and `SaveStatus`
     - `Attach`/`MarkDirty` with `ITimer` from `TimeProvider` firing at `min(now + 1 s, firstDirty + 5 s)`; save on the thread pool via `Snapshot()` → print → `WriteAllBytesDurable(temp)` → `ReplaceFile`; `SemaphoreSlim(1)` serialization; failure restores dirty, raises `Failed`, does not re-arm; later success raises `Saved`; `FlushAsync`, `SaveNowAsync`, `WhenIdleAsync`, `DisposeAsync`
     - _Requirements: 1.5, 1.9, 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 12.8, 15.7_
   - [ ]* 11.2 Write property test for debounce timing
