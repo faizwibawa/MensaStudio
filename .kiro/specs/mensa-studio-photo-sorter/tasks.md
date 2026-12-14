@@ -214,7 +214,7 @@ Commands (non-watch):
   - [ ]* 12.4 Write property test for the LRU cache
     - **Property 8: LRU cache matches a list model**
     - **Validates: Requirements 5.3, 5.7**
-  - [ ] 12.5 Implement `PreloadPlan` and `PreloadScheduler.Plan`
+  - [x] 12.5 Implement `PreloadPlan` and `PreloadScheduler.Plan`
     - `NewQueue` = window positions not held, in flight or failed (window order); `ToTouch` = held window positions; `ToCancel` = queued positions outside the window
     - _Requirements: 5.1, 5.4, 5.8_
   - [ ]* 12.6 Write property test for the preload plan
